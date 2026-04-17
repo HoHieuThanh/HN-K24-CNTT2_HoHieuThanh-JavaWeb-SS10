@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <h1>Task Form</h1>
+    <form method="post" th:action="/home/add-task/ok" th:object="taskItem">
+        <label for="id">Task ID</label>
+        <input type="text" id="id" name="id" th:field="*{id}">
+        <label for="title">Task Name</label>
+        <input type="text" id="title" title="title" th:field="*{title}">
+        <label for="deadline">Deadline</label>
+        <input type="date" id="deadline" th:field="*{deadline}">
+        <label for="priority">Priority</label>
+        <input type="text" id="priority" th:field="*{priority}">
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
